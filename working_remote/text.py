@@ -1,35 +1,9 @@
-# P1 What is missing from current agent evaluations?
-
-Final-answer accuracy does not establish analytical validity.
-
-# P2 What does Galaxy provide?
-
-Structured execution and automatically recorded analytical provenance.
-
-# P3 What did we develop and evaluate?
-
-An agent interface and a comparative evaluation comprising 3,780 runs.
-
-# P4 Can agents use Galaxy accurately?
-
-Comparable final-answer accuracy across two public benchmarks.
-
-# P5 What happens during multi-step analyses?
-
-Task- and model-dependent differences in intermediate-output performance.
-
-# P6 Why do execution environments differ?
-
-Distinct failure mechanisms and opportunities for platform improvement.
-
-# P7 How consistently do agents produce correct results?
-
-Repeated execution reveals additional capability that validation could recover.
-  
-# P8 Can the agent interface become more efficient?
-
-Interface engineering reduces token overhead.
-
-# P9 What does this work establish?
-
-Existing computational workbenches are viable execution environments for scientific AI agents.
+What is missing from current agent evaluations? A correct answer does not show how it was obtained, so researchers need ways to examine the decisions and operations behind agent results.
+What do agents lack, and how can Galaxy bridge the gap? On its own, an agent rarely keeps a full record of how it got its result. Galaxy builds that record into how analyses run: versioned, community-curated tools, managed dependencies, remote computing and standardized histories.
+What did we develop and evaluate? Galaxy-MCP, an MCP server with agent skills and user-defined tools. We compared it with agents writing their own code across three benchmarks and 3,780 runs.
+Can agents work through Galaxy without losing accuracy? Yes: final-answer accuracy was comparable to custom code on BixBench-Verified-50 and CompBioBench.
+What happens to intermediate results in multi-step analyses? Lower-scoring models produced more correct required outputs with Galaxy, much of it on one imaging task, so the effect depends on task and model.
+Why do the two environments fail differently, and what do histories add? With custom code, agents reimplemented tools; with Galaxy, they set wrong parameters. Galaxy did not prevent errors, but its histories made them visible and showed where the platform misleads agents.
+How consistently do agents produce correct results? Majority voting adds little, but a correct attempt often exists, so validating attempts offers the largest gain, and histories give a basis for doing so.
+What does working through Galaxy cost, and can engineering reduce it? Galaxy runs used more tokens. The same execution records that support human review guided changes to the interface that cut the token ratio by about half with steady accuracy.
+What does this work establish? Trust in agent analyses can be built into the environment agents work in: agents plan, Galaxy executes and records, and researchers inspect, without rebuilding existing infrastructure.
